@@ -2,6 +2,8 @@
 
 Este documento explica, por ordem, como o protótipo foi construído. O desenho que se seguiu está em [plano.md](plano.md). Os comandos para repetir a experiência estão no [README](../README.md).
 
+É um trabalho de grupo de Adriane A. Gonçalves (240000004) e Bruno Hortelão (240001083), da disciplina de Agentes Inteligentes e Sistemas Multiagentes, da professora Maryam Abbasi.
+
 O objetivo não foi criar um classificador de lesões. Um modelo publicado já devolve sempre uma classe, mesmo quando a imagem é má ou o caso é ambíguo. O que se construiu foi uma comparação: um limiar de confiança fixo, de um lado, e um sistema de agentes que aceita a predição, pede um segundo modelo ou referencia o caso, do outro.
 
 ## 1. Linguagem e ambiente

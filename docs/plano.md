@@ -1,6 +1,6 @@
 # SkinGuard AI: plano de implementação
 
-Protótipo em Python 3.11 ou superior para a disciplina de Agentes Inteligentes. Não se treina, não se afina e não se altera nenhum modelo de visão. Os classificadores já publicados entram congelados, em inferência (`torch.no_grad()` e `model.eval()`), e o código novo é o sistema de agentes: qualidade, incerteza, segunda opinião e um coordenador que aceita, escala ou se abstém.
+Protótipo em Python 3.11 ou superior para a disciplina de Agentes Inteligentes e Sistemas Multiagentes, da professora Maryam Abbasi. Trabalho de grupo de Adriane A. Gonçalves (240000004) e Bruno Hortelão (240001083). Não se treina, não se afina e não se altera nenhum modelo de visão. Os classificadores já publicados entram congelados, em inferência (`torch.no_grad()` e `model.eval()`), e o código novo é o sistema de agentes: qualidade, incerteza, segunda opinião e um coordenador que aceita, escala ou se abstém.
 
 O contributo é a política de decisão, não o classificador. O percurso de como isto foi construído está em [passo-a-passo.md](passo-a-passo.md).
 

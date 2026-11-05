@@ -4,7 +4,7 @@ Sistema de agentes para rastreio de melanoma no HAM10000. Os classificadores já
 
 Não é um dispositivo clínico.
 
-O desenho está em [docs/plano.md](docs/plano.md). A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md). Os comandos para testar e correr a experiência estão em [docs/como-rodar.md](docs/como-rodar.md).
+O desenho está em [docs/plano.md](docs/plano.md). A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md). Os comandos para testar e correr a experiência estão em [docs/como-rodar.md](docs/como-rodar.md). A apresentação da disciplina está em [docs/SkinGuardAI_AgentesInteligentes.pptx](docs/SkinGuardAI_AgentesInteligentes.pptx).
 
 ## Modelos e dados
 
