@@ -1,0 +1,50 @@
+seed: 42
+
+data:
+  metadata: data/HAM10000_metadata.tab
+  images_dir: data/images
+  cache: data/cache/predictions.json
+
+models:
+  primary: Kuldeepmishra3/vit-large-skin-cancer-ham10000
+  second: kokulan123/skin-lesion-classifier
+
+split:
+  # Fração das lesões usada só para escolher o limiar. O resto é o relatório.
+  policy_fraction: 0.3
+
+quality:
+  # Nitidez: variância do Laplaciano em cinzento. Brilho e contraste: média e desvio padrão, 0-255.
+  sharpness_min: 80.0
+  brightness_min: 40.0
+  brightness_max: 220.0
+  contrast_min: 20.0
+
+uncertainty:
+  # Rubrica dada ao agente de incerteza. Não altera os pesos do classificador.
+  margin_min: 0.25
+  entropy_max: 1.2
+
+baseline:
+  target_sensitivity: 0.95
+  threshold_step: 0.01
+
+evaluation:
+  sensitivity_targets: [0.9, 0.95]
+
+agents:
+  # null percorre todo o conjunto de relatório. 200 é um subconjunto estratificado.
+  sample_size: 200
+
+cache:
+  batch_size: 1
+  flush_every: 25
+
+llm:
+  model: qwen2.5:7b
+  base_url: http://localhost:11434/v1
+  api_key: ollama
+  temperature: 0
+  timeout: 120
+
+results_dir: results
