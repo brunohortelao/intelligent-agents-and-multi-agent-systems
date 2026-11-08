@@ -1,11 +1,23 @@
+# Agentes Inteligentes e Sistemas Multiagentes
+Professora: Maryam Abbasi
+
+Equipa:
+- Adriane A. Gonçalves (240000004) 
+- Bruno Hortelão (240001083)
 # SkinGuard AI
 
-Sistema de agentes para rastreio de melanoma no HAM10000. Os classificadores já publicados entram só em inferência. O código novo é a comparação entre um limiar de confiança fixo e quatro agentes: qualidade, incerteza, segunda opinião e coordenador.
+Sistema de agentes para rastreio de melanoma no dataset [HAM10000](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000). Utilizando classificadores já publicados, com o objetivo de realizar comparação entre um limiar de confiança fixo e quatro agentes: qualidade, incerteza, segunda opinião e coordenador.
 
-Não é um dispositivo clínico.
+Não tem o objetivo de se é um dispositivo clínico.
 
-O desenho está em [docs/plano.md](docs/plano.md). A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md). Os comandos para testar e correr a experiência estão em [docs/como-rodar.md](docs/como-rodar.md). A apresentação da disciplina está em [docs/SkinGuardAI_AgentesInteligentes.pptx](docs/SkinGuardAI_AgentesInteligentes.pptx).
+O plano de implementação foi realizado com o Curso e o Grok e está disponivel em [docs/plano.md](docs/plano.md). 
 
+A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md). 
+
+Os comandos para testar e correr estão em [docs/como-rodar.md](docs/como-rodar.md). 
+
+A apresentação do projeto está em [docs/SkinGuardAI_AgentesInteligentes.pptx](docs/SkinGuardAI_AgentesInteligentes.pptx).
+ß
 ## Modelos e dados
 
 - Classificador principal: `Kuldeepmishra3/vit-large-skin-cancer-ham10000`
