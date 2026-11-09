@@ -12,7 +12,9 @@ Não tem o objetivo de se é um dispositivo clínico.
 
 O plano de implementação foi realizado com o Curso e o Grok e está disponivel em [docs/plano.md](docs/plano.md). 
 
-A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md). 
+A explicação de como foi construído está em [docs/passo-a-passo.md](docs/passo-a-passo.md).
+
+A explicação de cada parte do código, para apresentar o trabalho, está em [docs/explicacao.md](docs/explicacao.md). 
 
 Os comandos para testar e correr estão em [docs/como-rodar.md](docs/como-rodar.md). 
 
