@@ -1,3 +1,5 @@
+# Tudo o que se pode configurar
+#Fixa a partição e a amostra. A mesma semente dá a mesma divisão.
 seed: 42
 
 data:
